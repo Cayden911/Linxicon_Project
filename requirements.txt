@@ -1,0 +1,4 @@
+sentence-transformers>=3.0.0
+gradio>=4.40.0
+numpy>=1.26.0
+requests>=2.32.0
